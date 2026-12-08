@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- HEAD: page settings, title and styles -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhiram Ramesh – About Me, Education and Riga's Art Nouveau</title>
+  <style>
+    body { font-family: "Segoe UI", system-ui, sans-serif; max-width: 920px; margin: 0 auto; padding: 0 18px 48px; line-height: 1.65; color: #0b1324; background: #f4f6fb; }
+    .top { background: linear-gradient(120deg, #0b1324, #1d2a5c); color: #e8ecf8; padding: 26px 24px; border-radius: 0 0 16px 16px; }
+    .top h1 { margin: 0; letter-spacing: 0.5px; }
+    .top p { margin: 4px 0 0; color: #9fb0d8; }
+    h2 { color: #3b5bfd; margin-top: 2rem; }
+    h2::before { content: "▸ "; color: #00b894; }
+    h3 { color: #1d2a5c; margin-bottom: 4px; }
+    li { margin: 3px 0; }
+    .card { background: #fff; border: 1px solid #dfe4f0; border-radius: 12px; padding: 6px 22px 14px; margin-top: 16px; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 640px) { .two { grid-template-columns: 1fr; } }
+    hr { border: none; border-top: 3px dashed #3b5bfd; margin: 2.5rem 0; }
+
+    /* Coloured box for the interesting topic */
+    .topic { background: #1d2a5c; color: #e8ecf8; padding: 8px 26px 24px; border-radius: 16px; border-left: 8px solid #00b894; }
+    .topic h2 { color: #7ee2c4; }
+    .topic h2::before { color: #ffd479; }
+    .topic h3 { color: #ffd479; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 14px; margin: 16px 0; }
+    .gallery figure { margin: 0; background: #0b1324; border-radius: 12px; overflow: hidden; border: 1px solid #3a4a85; }
+    .gallery img { width: 100%; height: 190px; object-fit: cover; display: block; }
+    .gallery figcaption { padding: 8px 12px; font-size: 0.85rem; color: #c9d3ef; }
+    .gallery figcaption b { color: #7ee2c4; }
+    .topic table { border-collapse: collapse; width: 100%; margin: 12px 0; background: #16214a; }
+    .topic th, .topic td { border: 1px solid #3a4a85; padding: 7px 10px; text-align: left; }
+    .topic th { background: #3b5bfd; color: #fff; }
+    .topic tr:nth-child(even) td { background: #1b275a; }
+    .topic a { color: #7ee2c4; font-weight: 600; }
+    .credit { font-size: 0.78rem; color: #9fb0d8; }
+  </style>
+</head>
+
+<!-- BODY: everything shown on the page -->
+<body>
+
+  <!-- 1. Main heading -->
+  <div class="top">
+    <h1>Abhiram Ramesh</h1>
+    <p>Web Technologies · Task for 30.09.2026 · Riga Nordic University</p>
+  </div>
+
+  <!-- 2. About me -->
+  <h2>About me</h2>
+  <div class="card">
+    <p>My name is <strong>Abhiram Ramesh</strong>. I am from <strong>India</strong> and I study <strong>Computer Systems</strong> at Riga Nordic University in <strong>Riga, Latvia</strong>. My goal is to start my career as an <em>entry-level IT professional</em> – somebody who keeps computers, networks and applications running for the people who use them.</p>
+    <p>I enjoy building small tools that solve a real problem. My own project, <strong>THE START</strong>, is a task scheduling and reminder app made with Python and SQLite, because I kept forgetting deadlines.</p>
+
+    <h3>A few things about me</h3>
+    <ul type="square">
+      <li>Languages I speak:
+        <ul type="circle">
+          <li>Malayalam – my first language</li>
+          <li>English – for my studies and daily life in Riga</li>
+        </ul>
+      </li>
+      <li>Skills I am working on:
+        <ul type="circle">
+          <li>Technical: Python, SQLite, web development, cloud basics</li>
+          <li>Personal: problem-solving, teamwork, adaptability, time management</li>
+        </ul>
+      </li>
+      <li>Favourite way to learn: break something on purpose, then fix it.</li>
+    </ul>
+  </div>
+
+  <!-- 3. Education -->
+  <h2>Education</h2>
+  <div class="two">
+
+    <!-- 3A. Before university: unordered list with a nested list -->
+    <div class="card">
+      <h3>Before university</h3>
+      <ul type="disc">
+        <li>School years in India
+          <ul type="circle">
+            <li>Favourite subjects: Mathematics and Computer Science</li>
+            <li>First time writing code: simple Python programs</li>
+          </ul>
+        </li>
+        <li>Moving to Latvia in 2023
+          <ul type="circle">
+            <li>New country, new language around me</li>
+            <li>Started my bachelor's at RNU</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- 3B. University: ordered list with nested ordered lists -->
+    <div class="card">
+      <h3>Riga Nordic University (2023 – 2028)</h3>
+      <ol type="I">
+        <li>Bachelor's in Computer Systems
+          <ol type="a">
+            <li>Programming</li>
+            <li>Database systems</li>
+            <li>Web development</li>
+            <li>Cloud technologies</li>
+          </ol>
+        </li>
+        <li>Topics I presented on
+          <ol type="a">
+            <li>Information system organisation strategy</li>
+            <li>Modern application development</li>
+          </ol>
+        </li>
+        <li>This semester
+          <ol type="a">
+            <li>Web Technologies (this course!)</li>
+          </ol>
+        </li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- 3C. A description list for my project -->
+  <div class="card">
+    <h3>Project from my studies</h3>
+    <dl>
+      <dt><strong>THE START</strong></dt>
+      <dd>Task scheduling and reminder application · Python + SQLite</dd>
+    </dl>
+  </div>
+
+  <!-- 4. Separator line -->
+  <hr>
+
+  <!-- 5. Interesting topic: Riga's Art Nouveau (coloured box) -->
+  <section class="topic">
+    <h2>Interesting topic: Art Nouveau in Riga</h2>
+    <p>When I walk to class I pass some of the most decorated buildings in Europe. Around <strong>one third</strong> of the buildings in Riga's centre are built in <strong>Art Nouveau</strong> (in Latvian: <em>jūgendstils</em>), a style from about 1900 full of faces, flowers, animals and curved lines. No other city has so many of them, and the historic centre is a <strong>UNESCO World Heritage Site</strong>.</p>
+
+    <!-- Five pictures from Wikimedia Commons -->
+    <div class="gallery">
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Alberta_iela_13_un_Str%C4%93lnieku_4a_%28Riga%29.jpg/960px-Alberta_iela_13_un_Str%C4%93lnieku_4a_%28Riga%29.jpg" alt="Two richly decorated pastel facades on Alberta street in Riga">
+        <figcaption><b>1.</b> Alberta iela 13 (left), designed by Mikhail Eisenstein, 1904</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Art_Nouveau_Architecture_in_Riga_%281%29_37.jpg/960px-Art_Nouveau_Architecture_in_Riga_%281%29_37.jpg" alt="A sculpture standing on top of an ornate Art Nouveau roof">
+        <figcaption><b>2.</b> Sculptures even stand on the rooftops</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Art_Nouveau_Architecture_in_Riga_%281%29_39.jpg/960px-Art_Nouveau_Architecture_in_Riga_%281%29_39.jpg" alt="Close-up of a carved stone mask on a facade">
+        <figcaption><b>3.</b> A stone mask – faces are everywhere</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Art_Nouveau_Riga_03.jpg/960px-Art_Nouveau_Riga_03.jpg" alt="A white Art Nouveau building with a pointed tower on a sunny street">
+        <figcaption><b>4.</b> Towers and gables on a quiet street</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Art_Nouveau_Riga_14.jpg/960px-Art_Nouveau_Riga_14.jpg" alt="A cream Art Nouveau building with a decorated gable against a bright sky">
+        <figcaption><b>5.</b> A decorated gable against the sky</figcaption>
+      </figure>
+    </div>
+    <p class="credit">Photos from Wikimedia Commons: 1 – David Jackson (public domain); 2, 3 – Inga Tomane (CC BY-SA 4.0); 4, 5 – Scotch Mist (CC BY-SA 4.0).</p>
+
+    <h3>Riga's Art Nouveau in numbers</h3>
+    <table>
+      <tr><th>Fact</th><th>Value</th></tr>
+      <tr><td>Share of buildings in the centre in this style</td><td>about one third</td></tr>
+      <tr><td>Main building period</td><td>roughly 1899 – 1914</td></tr>
+      <tr><td>Most famous street</td><td>Alberta iela (Albert Street)</td></tr>
+      <tr><td>Best-known architect</td><td>Mikhail Eisenstein</td></tr>
+      <tr><td>UNESCO World Heritage since</td><td>1997 (Historic Centre of Riga)</td></tr>
+      <tr><td>Museum to visit</td><td>Riga Art Nouveau Museum, Alberta iela 12</td></tr>
+    </table>
+
+    <h3>Why I find it interesting</h3>
+    <ol type="1">
+      <li>Every facade is different – it is like a street of hand-made designs, more than 100 years before CSS.</li>
+      <li>The style mixed new technology of its time (steel, concrete, big windows) with decoration – the same balance between function and looks that a good website needs.</li>
+      <li>The architect Mikhail Eisenstein was the father of Sergei Eisenstein, one of the most famous film directors in history.</li>
+    </ol>
+    <p>Read more: <a href="https://en.wikipedia.org/wiki/Art_Nouveau_architecture_in_Riga" target="_blank" rel="noopener">Art Nouveau architecture in Riga on Wikipedia</a></p>
+  </section>
+
+</body>
+</html>

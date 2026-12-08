@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profile page of Abhiram Ramesh – Computer Systems student at RNU in Riga.">
+  <meta name="author" content="Abhiram Ramesh">
+  <title>Abhiram Ramesh – Profile</title>
+  <style>
+    body { font-family: "Segoe UI", system-ui, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 20px 40px; line-height: 1.6; color: #0b1324; background: #f4f6fb; }
+    header { background: #0b1324; color: #e8ecf8; padding: 22px 24px; border-radius: 12px; }
+    header h1 { margin: 0; font-size: 2rem; }
+    header p { margin: 4px 0 12px; color: #9fb0d8; }
+    nav a { color: #7ee2c4; margin-right: 14px; font-weight: 600; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    section, article, aside { background: #fff; border: 1px solid #dfe4f0; border-radius: 12px; padding: 4px 22px 18px; margin-top: 20px; }
+    h2 { color: #3b5bfd; border-bottom: 2px solid #dfe4f0; padding-bottom: 4px; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+    th, td { border: 1px solid #dfe4f0; padding: 6px 10px; text-align: left; vertical-align: top; }
+    th { background: #e8edff; }
+    caption { font-weight: 600; text-align: left; padding-bottom: 6px; }
+    code, kbd, samp { background: #eef1f8; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+    kbd { border: 1px solid #b9c2d8; border-bottom-width: 2px; }
+    dt { font-weight: 700; margin-top: 8px; }
+    dd { margin-left: 18px; }
+    aside { background: #e9fbf5; border-color: #9fe5cf; }
+    figure { float: right; margin: 0 0 10px 16px; text-align: center; }
+    figcaption { font-size: 0.8rem; color: #5b6784; }
+    blockquote { margin: 12px 0; padding: 8px 16px; border-left: 4px solid #00b894; background: #f3fdf9; }
+    footer { margin-top: 30px; color: #5b6784; font-size: 0.9rem; text-align: center; }
+    @media (max-width: 560px) { figure { float: none; margin: 0 0 12px; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Abhiram Ramesh</h1>
+    <p>Computer Systems student · <abbr title="Riga Nordic University">RNU</abbr>, Riga · aspiring IT professional</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#studies">Studies</a>
+      <a href="#skills">Skills</a>
+      <a href="#project">Project</a>
+      <a href="#contact">Contact</a>
+      <a href="#tags">Tags used</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <h2>About me</h2>
+      <figure>
+        <svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Initials AR">
+          <rect width="120" height="120" rx="18" fill="#0b1324"/>
+          <text x="60" y="74" text-anchor="middle" font-size="44" font-weight="700" fill="#7ee2c4" font-family="monospace">AR</text>
+        </svg>
+        <figcaption>Abhiram R. – <q>hello, world</q></figcaption>
+      </figure>
+      <p>Hi! I am <strong>Abhiram Ramesh</strong>, a student of <strong>Computer Systems</strong> at Riga Nordic University in Latvia. I started my bachelor's in <time datetime="2023-09">2023</time> and I expect to graduate in <time datetime="2028">2028</time>.</p>
+      <p>I like to understand <em>how things work under the hood</em>: how a computer runs a program, how a database stores data and how a website reaches your browser. My goal is to start my career as an <mark>entry-level IT professional</mark> and grow from there.</p>
+      <p>My first language is Malayalam, and I use English every day in Riga. When I am not coding I like football, films and exploring new parts of the city.</p>
+      <blockquote cite="https://en.wikipedia.org/wiki/Alan_Kay">
+        <p>“The best way to predict the future is to invent it.”</p>
+        <footer>– <cite>Alan Kay</cite></footer>
+      </blockquote>
+    </section>
+
+    <section id="studies">
+      <h2>My studies</h2>
+      <dl>
+        <dt>Programme</dt>
+        <dd>Bachelor's degree in Computer Systems</dd>
+        <dt>University</dt>
+        <dd>Riga Nordic University (RNU), Riga, Latvia</dd>
+        <dt>Years</dt>
+        <dd><time datetime="2023">2023</time> – expected <time datetime="2028">2028</time></dd>
+      </dl>
+
+      <h3>Study areas I enjoy</h3>
+      <table>
+        <caption>What I learn and where I use it</caption>
+        <thead>
+          <tr><th scope="col">Area</th><th scope="col">What I learn</th><th scope="col">Used in</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Programming</td><td>Python, problem solving, algorithms</td><td>My task scheduler project</td></tr>
+          <tr><td>Databases</td><td>SQL, SQLite, tables and relations</td><td>Storing tasks and reminders</td></tr>
+          <tr><td>Web development</td><td>HTML, CSS and JavaScript</td><td>This page</td></tr>
+          <tr><td>Cloud</td><td>Servers, storage and services on the internet</td><td>Future projects</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="3"><small>Course this semester: Web Technologies</small></td></tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li><strong>Programming:</strong> Python</li>
+        <li><strong>Databases:</strong> SQLite, database fundamentals</li>
+        <li><strong>Web:</strong> HTML and CSS <ins>(new this semester)</ins></li>
+        <li><strong>Soft skills:</strong> problem-solving, teamwork, adaptability, time management</li>
+      </ul>
+      <p>Python: <progress value="65" max="100">65%</progress> · HTML: <progress value="40" max="100">40%</progress></p>
+      <p>A shortcut I use every day: <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>I</kbd> opens the browser DevTools.</p>
+      <p>Water in chemistry is H<sub>2</sub>O, and 2<sup>10</sup> = 1024 bytes is one kibibyte.</p>
+    </section>
+
+    <article id="project">
+      <h2>My project: THE START</h2>
+      <p><strong>THE START</strong> is a task scheduling and reminder application I built with <code>Python</code> and <code>SQLite</code>. You add a task with a date, and the program reminds you when it is due.</p>
+      <ol>
+        <li>The user types a task and a deadline.</li>
+        <li>The program saves it in an SQLite table.</li>
+        <li>Every minute it checks for tasks that are due and shows a reminder.</li>
+      </ol>
+      <p>The query that finds due tasks looks like this:</p>
+      <pre><code>SELECT title, due FROM tasks
+WHERE done = 0 AND due &lt;= datetime('now');</code></pre>
+      <p>When I run it, the output is: <samp>Reminder: Submit Web Technologies task (due 16.09)</samp></p>
+      <p>The variable <var>due</var> holds the deadline. My first version stored dates as plain text – <del>"16/09/26"</del> – but now I use the ISO format <code>2026-09-16</code>.</p>
+    </article>
+
+    <aside>
+      <h3>Fun fact</h3>
+      <p>The first computer bug was a real moth found in a computer in <time datetime="1947">1947</time>.</p>
+    </aside>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <address>
+        Email: <a href="mailto:abhiramramesh6@gmail.com">abhiramramesh6@gmail.com</a><br>
+        Riga Nordic University, Riga, Latvia
+      </address>
+    </section>
+
+    <hr>
+
+    <section id="tags">
+      <h2>Tags used on this page</h2>
+      <table>
+        <thead>
+          <tr><th scope="col">Tag</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>&lt;!DOCTYPE&gt;</code>, <code>&lt;html&gt;</code></td><td>Says this is an HTML5 page; the root element of everything.</td></tr>
+          <tr><td><code>&lt;head&gt;</code>, <code>&lt;meta&gt;</code>, <code>&lt;title&gt;</code>, <code>&lt;style&gt;</code></td><td>Information about the page: encoding, mobile view, description, author, tab title and CSS.</td></tr>
+          <tr><td><code>&lt;body&gt;</code></td><td>Everything visible on the page.</td></tr>
+          <tr><td><code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;footer&gt;</code></td><td>Page areas: top, menu, main content and bottom.</td></tr>
+          <tr><td><code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code></td><td>A themed part of the page, a stand-alone piece (my project) and side information (fun fact).</td></tr>
+          <tr><td><code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code>, <code>&lt;h3&gt;</code></td><td>Headings, from the most important down.</td></tr>
+          <tr><td><code>&lt;p&gt;</code>, <code>&lt;br&gt;</code>, <code>&lt;hr&gt;</code></td><td>A paragraph, a line break and a thematic break (horizontal line).</td></tr>
+          <tr><td><code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;mark&gt;</code>, <code>&lt;small&gt;</code></td><td>Important, stressed, highlighted and small print text.</td></tr>
+          <tr><td><code>&lt;ins&gt;</code>, <code>&lt;del&gt;</code></td><td>Text that was added and text that was removed.</td></tr>
+          <tr><td><code>&lt;sub&gt;</code>, <code>&lt;sup&gt;</code></td><td>Subscript (H<sub>2</sub>O) and superscript (2<sup>10</sup>).</td></tr>
+          <tr><td><code>&lt;a&gt;</code></td><td>A link – to a section of the page or to an email address.</td></tr>
+          <tr><td><code>&lt;ul&gt;</code>, <code>&lt;ol&gt;</code>, <code>&lt;li&gt;</code></td><td>Bullet list, numbered list and list items.</td></tr>
+          <tr><td><code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code>, <code>&lt;dd&gt;</code></td><td>A description list: terms and their descriptions (my studies).</td></tr>
+          <tr><td><code>&lt;table&gt;</code>, <code>&lt;caption&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code></td><td>A table with a title, header, body, footer, rows, header cells and data cells.</td></tr>
+          <tr><td><code>&lt;figure&gt;</code>, <code>&lt;figcaption&gt;</code>, <code>&lt;svg&gt;</code></td><td>A picture with a caption; the picture is drawn with SVG (my initials).</td></tr>
+          <tr><td><code>&lt;blockquote&gt;</code>, <code>&lt;q&gt;</code>, <code>&lt;cite&gt;</code></td><td>A long quote, a short inline quote and the name of the source.</td></tr>
+          <tr><td><code>&lt;abbr&gt;</code></td><td>An abbreviation – hover over “RNU” to see the full name.</td></tr>
+          <tr><td><code>&lt;time&gt;</code></td><td>A date that computers can read.</td></tr>
+          <tr><td><code>&lt;progress&gt;</code></td><td>A progress bar – how far I am with each skill.</td></tr>
+          <tr><td><code>&lt;code&gt;</code>, <code>&lt;pre&gt;</code></td><td>Code in a monospace font; pre keeps the line breaks and spaces.</td></tr>
+          <tr><td><code>&lt;kbd&gt;</code>, <code>&lt;samp&gt;</code>, <code>&lt;var&gt;</code></td><td>Keyboard keys, program output and a variable name.</td></tr>
+          <tr><td><code>&lt;address&gt;</code></td><td>Contact information.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Web Technologies · Task for <time datetime="2026-09-16">16.09.2026</time> · Abhiram Ramesh</p>
+  </footer>
+
+</body>
+</html>
